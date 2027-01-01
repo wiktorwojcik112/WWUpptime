@@ -13,7 +13,7 @@
     "time": 751,
     "timeDay": 571,
     "timeWeek": 447,
-    "timeMonth": 516,
+    "timeMonth": 510,
     "timeYear": 667,
     "dailyMinutesDown": {
       "2026-04-30": 1100,
@@ -35,7 +35,7 @@
     "time": 460,
     "timeDay": 446,
     "timeWeek": 382,
-    "timeMonth": 449,
+    "timeMonth": 444,
     "timeYear": 456,
     "dailyMinutesDown": {
       "2026-01-04": 332,
@@ -58,7 +58,7 @@
     "time": 357,
     "timeDay": 206,
     "timeWeek": 264,
-    "timeMonth": 360,
+    "timeMonth": 357,
     "timeYear": 337,
     "dailyMinutesDown": {
       "2026-04-30": 1100,
@@ -71,18 +71,20 @@
     "url": "https://games.extiri.com",
     "icon": "https://icons.duckduckgo.com/ip3/games.extiri.com.ico",
     "slug": "extiri-games",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 823,
     "timeDay": 1071,
     "timeWeek": 749,
-    "timeMonth": 827,
+    "timeMonth": 823,
     "timeYear": 823,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2027-01-01": 0
+    }
   },
   {
     "name": "Snippex by Extiri",
@@ -98,7 +100,7 @@
     "time": 875,
     "timeDay": 801,
     "timeWeek": 727,
-    "timeMonth": 872,
+    "timeMonth": 869,
     "timeYear": 875,
     "dailyMinutesDown": {}
   },
@@ -116,7 +118,7 @@
     "time": 411,
     "timeDay": 543,
     "timeWeek": 369,
-    "timeMonth": 407,
+    "timeMonth": 403,
     "timeYear": 411,
     "dailyMinutesDown": {}
   }
